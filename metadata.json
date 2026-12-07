@@ -1,0 +1,10 @@
+{
+  "name": "PresensiKaryawan - Absensi Kerja Senin-Jumat",
+  "description": "Aplikasi absensi karyawan modern dengan jadwal kerja Senin sampai Jumat, verifikasi kehadiran, rekap laporan, dan manajemen cuti.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
